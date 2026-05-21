@@ -1,11 +1,15 @@
-## APIS & PACKAGES
-- [weather API documentation](https://weatherstack.com/documentation)
-- [request - npm package](https://www.npmjs.com/package/postman-request)
-- [mapbox API](https://www.mapbox.com/)
+## Services and dependencies used
 
-## Geocoding
+- [Mapbox](https://www.mapbox.com "mapbox.com") - geocoding
+- [Weatherstack](https://https://weatherstack.com "weatherstack.com") - weather forecast
+- [hbs](https://www.npmjs.com/package/hbs "npmjs.com") - view engine
 
-1. Get latitude and lontitude from address entered
-3. Limit matching responses to 1
+To run the app locally:
 
+1. `npm install` - to intall dependencies
+2. `npm run dev` - to start the server
+3. The app is live on http://localhost:3000
 
+[Live demo](https://weather-app-express-kqur.onrender.com/)
+
+![App screenshot](./public/img/screenshot.png "App screenshot")
