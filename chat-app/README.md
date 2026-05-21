@@ -1,12 +1,25 @@
-# Chat application
+# Chat App
 
-This is a chat application built with node.js and socket.io.
+Real-time multi-room chat with profanity filtering.
 
 [Live demo](https://chat-app-devs.onrender.com)
 
-In order to run the project locally open `/chat-app` directory in terminal and
-type: `npm i` and `npm run dev`. The app in live on localhost 3000
+![Joining the chat](screenshots/screenshot-1.png)
+![Chat](screenshots/screenshot-2.png)
 
-<img src="screenshots/screenshot-1.png" alt="Joining the chat" width="700"/>
+## Run locally
 
-![Chat](screenshots/screenshot-2.png?raw=true "Chat")
+```bash
+npm install
+npm run dev
+# Visit http://localhost:3000
+```
+
+## Tech
+
+- Express, Socket.io, bad-words, nodemon
+
+## Recommendations
+
+- Messages are lost on restart — add MongoDB to persist chat history
+- Add authentication so users are identified before entering a room

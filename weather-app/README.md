@@ -1,15 +1,35 @@
-## Services and dependencies used
+# Weather App
 
-- [Mapbox](https://www.mapbox.com "mapbox.com") - geocoding
-- [Weatherstack](https://https://weatherstack.com "weatherstack.com") - weather forecast
-- [hbs](https://www.npmjs.com/package/hbs "npmjs.com") - view engine
-
-To run the app locally:
-
-1. `npm install` - to intall dependencies
-2. `npm run dev` - to start the server
-3. The app is live on http://localhost:3000
+Web app that takes a location, geocodes it via Mapbox, and returns a weather forecast via Weatherstack.
 
 [Live demo](https://weather-app-express-kqur.onrender.com/)
 
-![App screenshot](./public/img/screenshot.png "App screenshot")
+![App screenshot](./public/img/screenshot.png)
+
+## Prerequisites
+
+Copy `.env.example` to `.env` and fill in your API keys:
+
+```bash
+cp .env.example .env
+```
+
+- [Weatherstack](https://weatherstack.com) → `WEATHERSTACK_API_KEY`
+- [Mapbox](https://mapbox.com) → `MAPBOX_ACCESS_TOKEN`
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+# Visit http://localhost:3000
+```
+
+## Tech
+
+- Express, Handlebars (hbs), dotenv, request, nodemon
+
+## Recommendations
+
+- The `request` package is deprecated — migrate to the built-in `fetch` (Node 18+)
+- Consider caching geocode results to reduce Mapbox API calls

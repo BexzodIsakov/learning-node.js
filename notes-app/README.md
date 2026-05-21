@@ -1,58 +1,22 @@
-# Notes app in Node.js
+# Notes App
 
-All notes are saved inside _notes.json_.
-[Yargs](https://www.npmjs.com/package/yargs) package is used to add commands to
-create, read, list, and delete notes.  
-### Before running the app, install node modules:  
-`npm install`
+CLI tool for creating and managing notes, stored as JSON on disk.
 
-## Adding a new note
+## Run
 
-### command:
+```bash
+npm install
+node index.js add --title="Lunch" --body="Have lunch at 1.30"
+node index.js list
+node index.js read --title="Lunch"
+node index.js remove --title="Lunch"
+```
 
-`node index.js add --title="Lunch" --body="Have lunch at 1.30"`
+## Tech
 
-### result:
+- yargs (CLI argument parsing), chalk (colored output)
 
-_notes.json_  
-` [ { "title": "Lunch", "body": "Have lunch at 1.30" } ]`
+## Recommendations
 
-## Removing a note by title
-
-### command:
-
-`node index.js remove --title="Lunch"`
-
-### result:
-
-_notes.json_  
-`[]`
-
-## Listing all notes
-
-_notes.json_  
-`[ { "title": "Lunch", "body": "Have lunch at 1.30" }, { "title": "Meeting", "body": "Online meeting" } ]`
-
-### command:
-
-`node index.js list`
-
-### result:
-
-{ "title": "Lunch", "body": "Have lunch at 1.30" },  
-{"title":"Meeting", "body": "Online meeting" }
-
-## Read a single note by title
-
-_notes.json_  
-`[ { "title": "Lunch", "body": "Have lunch at 1.30" }, { "title": "Meeting", "body": "Online meeting" } ]`
-
-### command:
-
-`node index.js read --title="Lunch"`
-
-### result:
-
-{ "title": "Lunch", "body": "Have lunch at 1.30" }
-
-**add update and completed list completed list incompleted**
+- Replace the JSON file store with SQLite for a more realistic data layer
+- Add a `--search` flag to filter notes by keyword
